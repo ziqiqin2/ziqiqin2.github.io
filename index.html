@@ -66,6 +66,10 @@ figcaption button{white-space:nowrap}
 .brief h4{font: 1.26rem/1.3 var(--serif);margin:0;letter-spacing:-.015em}
 .brief p{font-size:1rem}
 .brief button{font-size:.93rem}
+#vision{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);border-top:1px solid var(--ink);padding:1.85rem 0 3.6rem}
+#vision h2{font-size:clamp(1.95rem,2.8vw,2.45rem)}
+#vision p{margin-top:1.06rem;font-size:1.035rem;line-height:1.65}
+#vision .lead{margin-top:1.45rem;font:clamp(1.27rem,1.72vw,1.52rem)/1.38 var(--serif);letter-spacing:-.012em;color:var(--ink)}
 #publications{padding-bottom:2.9rem}
 .papers{margin-top:.8rem}
 .paper{display:grid;grid-template-columns:24% 1fr;gap:2rem;padding:1.7rem 0;align-items:baseline}
@@ -134,6 +138,10 @@ body:has(dialog[open]){overflow:hidden}
   .brief p{margin:.48rem 0}
   .brief+.brief{margin-top:1.7rem}
   .brief h4{font-size:1.33rem}
+  #vision{grid-template-columns:1fr;gap:2rem;padding:1.5rem 0 2.65rem}
+  #vision p{font-size:1rem;line-height:1.58;margin-top:.9rem}
+  #vision .lead{margin-top:1.1rem}
+  #mentoring{border-top:1px solid var(--line);padding-top:1.8rem}
   .paper{padding:1.5rem 0}
   .meta{margin-bottom:.6rem}
   .meta span{display:inline}
@@ -161,6 +169,7 @@ body:has(dialog[open]){overflow:hidden}
  <nav class="wrap" aria-label="Main">
   <a href="#about" aria-current="location">About</a>
   <a href="#projects">Research</a>
+  <a href="#vision">Vision</a>
   <a href="#publications">Publications</a>
   <a href="#contact">Contact</a>
  </nav>
@@ -173,8 +182,8 @@ body:has(dialog[open]){overflow:hidden}
    <div class="profile-links"><a href="https://scholar.google.com/citations?user=8tuRsjwAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://github.com/ziqiqin2" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ziqi-qin-3112bb13a/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
   </div>
   <div class="bio">
-   <p class="lead">I study how forests recover after harvest and how farming practices change the amount of carbon stored in soils.</p>
-   <p>My work combines field data and satellite observations with ecosystem models and machine learning. I’m especially interested in when storing more carbon comes at a cost to farmers and forest owners.</p>
+   <p class="lead">I study how farms and forests store carbon. I want my research to expand the choices farmers and forest owners have in managing their land.</p>
+   <p>I combine field measurements and satellite observations with process-based models and machine learning to study how forests recover after harvest and how farming practices affect soil carbon.</p>
    <p>I also study solar geoengineering and explore how AI agents can support causal inference in Earth system science.</p>
   </div>
  </section>
@@ -218,6 +227,22 @@ body:has(dialog[open]){overflow:hidden}
 <article class="brief" id="forest-landowners"><h4>When to harvest timber</h4><p>How much longer would a forest owner let Douglas-fir grow if they earned income from storing carbon as well as selling timber?</p><button type="button" aria-haspopup="dialog" aria-controls="case-owners">Project details</button></article>
 <article class="brief" id="solar-geoengineering"><h4>Solar geoengineering</h4><p>I use volcanic eruptions to study how changes in sunlight and temperature affect ecosystems and people.</p><button type="button" aria-haspopup="dialog" aria-controls="case-solar">Project details</button></article>
 </section>
+ </section>
+ <section id="vision" aria-label="Research and mentoring">
+  <section id="research-vision" aria-labelledby="vision-title">
+   <h2 id="vision-title">Research vision</h2>
+   <p class="lead">Studying how forests grow led me to ask why people harvest them when they do.</p>
+   <p>Delaying a harvest can keep more carbon in a forest, but it also postpones timber income. Who bears the cost of waiting? What would make it affordable? I want a forest owner to be able to question the assumptions in my model and see how the answer changes for their land.</p>
+   <p>I often wonder how much more we could discover by connecting what generations of scientists have already measured. A satellite gives us a snapshot of a forest. A decades-old harvest record tells us how long it has had to grow back.</p>
+   <p>I’m developing AI agents to help researchers find connections like these across disciplines. My goal is to make it possible to ask and answer questions that no single study was designed to address.</p>
+  </section>
+  <section id="mentoring" aria-labelledby="mentoring-title">
+   <h2 id="mentoring-title">Mentoring philosophy</h2>
+   <p class="lead">I remember how much courage it can take to share an unfinished idea with an advisor.</p>
+   <p>Students should know what I expect of them and what they can expect of me. It’s my responsibility to give honest feedback, share credit fairly and make it safe to admit a mistake. I want students to examine my reasoning as closely as I examine theirs.</p>
+   <p>My goal as a mentor is to foster intellectual independence. I want students to develop the judgment to recognize a question worth asking and the confidence to pursue it, even when it takes them well beyond my expertise.</p>
+   <p>I’d happily set aside an afternoon for a student who came in and said, “I think we’ve been asking the wrong question. Here’s the one I’d ask instead.”</p>
+  </section>
  </section>
  <section id="publications" aria-labelledby="papers-title">
   <div class="section-head"><h2 id="papers-title">Publication highlights</h2><a href="https://scholar.google.com/citations?user=8tuRsjwAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></div>
