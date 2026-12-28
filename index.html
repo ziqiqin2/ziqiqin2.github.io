@@ -91,6 +91,7 @@ body:has(dialog[open]){overflow:hidden}
 .topic{font-size:.9rem;color:var(--muted)}
 .case-content{padding:.5rem 2rem 2.2rem}
 .case-content h2{font-size:2rem}
+.case-content h2+p{margin-top:1rem}
 .case-content h3{font:600 1.08rem/1.38 var(--sans);letter-spacing:-.012em;margin:1.4rem 0 .44rem}
 .case-content p+p{margin-top:.7rem}
 .resources{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem}
@@ -298,13 +299,12 @@ body:has(dialog[open]){overflow:hidden}
  <div class="case">
    <div class="case-top"><p class="topic">Ongoing research</p><button class="close" aria-label="Close project" autofocus>Close</button></div>
    <div class="case-content">
-    <h2 id="heading-discovery">AI agents for causal inference in Earth system science.</h2>
-    <h3>Did thinning help trees survive drought?</h3>
-    <p>Suppose fewer trees died in thinned plots. Did thinning reduce competition for water, or were those plots wetter to begin with?</p>
-    <h3>Which records belong together?</h3>
-    <p>AI agents could recover plot locations and thinning dates from field reports, then match tree inventories, soil moisture measurements and weather records for the same places and years.</p>
-    <h3>What would distinguish the explanations?</h3>
-    <p>Measurements before thinning can reveal initial differences. In a randomized thinning experiment, we could then test whether soil moisture and survival change as an ecosystem model predicts under reduced competition for water.</p>
+    <h2 id="heading-discovery">AI agents for causal inference in Earth system science</h2>
+    <p>I’m developing methods for AI agents to reconstruct field experiments from scattered records. For example, agents could recover plot locations and thinning dates from archived reports and match them to tree inventories and local weather records.</p>
+    <h3>Forest thinning and drought survival</h3>
+    <p>Thinning may help trees survive drought by reducing competition for water. Higher survival in thinned plots could also reflect wetter soils before treatment.</p>
+    <h3>Evidence from field experiments</h3>
+    <p>Randomized trials help us estimate how thinning affects survival. To test the role of water, agents could identify trials with soil moisture measurements before and after thinning. We could then compare changes in treated and control plots with an ecosystem model’s predictions.</p>
    </div>
  </div>
 </dialog>
